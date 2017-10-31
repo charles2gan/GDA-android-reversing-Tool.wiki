@@ -85,10 +85,16 @@ Fully autonomous decoding IS able to circumvent the decoding technique and succe
 2.Algorithmic Tool
 
 The tool implements encryption and decryption functions。the implemented algorithms is following:
+
 Hash: md2 md4 md5 sha sha1 sha224 sha256 sha384 sha512
-Symmetric：des idea rc2 rc4 rc4-40 rc2-40 rc2-64 bf cast5 aes(128 192 256)and which module such as:ecb cbc ofb cfb，others:cfb1 cfb8
+
+Symmetric：des idea rc2 rc4 rc4-40 rc2-40 rc2-64 bf cast5 aes(128 192 256)and which module such as:ecb cbc ofb cfb，
+others:cfb1 cfb8
+
 Asymmetric：RSA
+
 Coding：base62, base64
+
 https://pic1.zhimg.com/v2-68f62e88330fab1b5acfedef6fea9198_b.png
 
 https://pic1.zhimg.com/v2-2dd4d1ea9453972b03f0ac97d50def80_b.png
