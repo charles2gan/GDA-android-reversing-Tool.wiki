@@ -10,18 +10,23 @@ I rewritten all Decompiler code basing on Decompiling theory for GDA3, And the d
 
 一、Main Interface
 Opening the GDA and draging the APK file that you want to analyze to the software interface:
+
 ![](https://pic3.zhimg.com/v2-120999005cc1da1ab2e6638f0f45454e_b.png)
 
-If the APP is reinforced(protected), the GDA will automatically identify the reinforcement and display between the Dex header and the APK permissions, as shown in fig.:
+If the APP is reinforced(protected), the GDA will automatically identify the reinforcement and display between the Dex header and the APK permissions, as shown in fig:
+
 ![](https://pic1.zhimg.com/v2-a12bf4dfbd4b8c3ff4f72bf5f5de400c_b.png)
 
 Click OPTLoad to enter the APK's entry function:
+
 ![](https://pic1.zhimg.com/v2-4cfaacf4cc8f29f56177c32a1a144ff0_b.png)
 
 In assembly code area, you can decompile the current method by F5.
+
 ![](https://pic2.zhimg.com/v2-fe1c19ab55776a197cd497a97ccbdb19_b.png)
 
 Double click into the called function, and X cross reference looks at the caller.
+
 ![](https://pic3.zhimg.com/v2-723ad1594dfb74c4e4fffa7017a63b86_b.png)
 
 二、Shortcut key
