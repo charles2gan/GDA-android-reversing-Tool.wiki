@@ -41,6 +41,7 @@ Shortcut key function description
 1.Binary XML decoding
 
 Fully autonomous decoding IS able to circumvent the decoding technique and successfully parse XML.
+
 ![](https://pic1.zhimg.com/v2-fb5e7add374dc5d5ed9c76dd054210a8_b.png)
 
 2.Algorithmic Tool
