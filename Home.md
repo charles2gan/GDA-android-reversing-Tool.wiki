@@ -35,45 +35,45 @@ Shortcut key function description
 
 GDAShortcut key
 
-X	Cross referencing, locating callers (strings, classes, methods, field, Smali, Java)
+X                   Cross referencing, locating callers (strings, classes, methods, field, Smali, Java)
 
-Esc/<-/Backspace	Back to the last visit
+Esc/<-/Backspace    Back to the last visit
 
-->	The next access method or class
+->                  The next access method or class
 
-G	Jump to the specified offset address
+G                   Jump to the specified offset address
 
-N	The cursor is placed on the variable/method/class name, and it can be modified
+N                   The cursor is placed on the variable/method/class name, and it can be modified
 
-S	Global Searching for all the elements.
+S                   Global Searching for all the elements.
 
-C	Comments，only supports the Java code
+C                   Comments，only supports the Java code
 
-Dblclick	The cursor is placed at the method/str, double-click to access method or str data.
+Dblclick            The cursor is placed at the method/str, double-click to access method or str data.
 
-M	the cursor is placed on the smali line and pressing M,and edit the instruction
+M                   the cursor is placed on the smali line and pressing M,and edit the instruction
 
-UP	Focus on the left tree and press it to access the previous method
+UP                  Focus on the left tree and press it to access the previous method
 
-Down	Focus on the left tree and press it to access the next method
+Down                Focus on the left tree and press it to access the next method
 
-D	Dump the binary data of the method, only supports the Smali window
+D                   Dump the binary data of the method, only supports the Smali window
 
-Enter 	The input modification for all edit boxes takes effect
+Enter               The input modification for all edit boxes takes effect
 
-H	16 decimal show
+H                   16 decimal show
 
-Ctr+A	Select All
+Ctr+A               Select All
 
-Ctr+C	Copy
+Ctr+C               Copy
 
-Ctr+V	Paste, only applies editable controls
+Ctr+V	            Paste, only applies editable controls
 
-Ctr+X	Cut, only applies editable controls
+Ctr+X	            Cut, only applies editable controls
 
-Ctr+F	Find the string of the current window
+Ctr+F	            Find the string of the current window
 
-Ctr+S	Save the current modification and generate the GDA database file
+Ctr+S	            Save the current modification and generate the GDA database file
 
 三、Auxiliary tool
 
