@@ -4,9 +4,10 @@
 I am a reverse engineer. Sometimes, when I go to the customer site for Android malware analysis, the client asks me not to install any programs, and because almost all Android analysis tools need to install a Java environment, the analysis becomes difficult in this case. And a lot of times, I need to analyze in a pure virtual machine and get tired of installing various support environments. So I decided to develop the tool, and it took me nearly three years to develop it from start to finish. During the day, I need to work, and most of my spare time is occupied to complete the development of the tool.
 
 Note: Some versions of the tool are protected by TMD, so it will be reported by anti-virus software. Please add a white list when using it.
+
 ## GDA
 
-GDA is the more succinct, portable and fast interactive Android decompiler, It provides powerful static analysis supporting, and currently supports APK, DEX, ODEX, oat file.
+GDA is a fully interactive decompiler formed by my long-term research and Practice on decompilation theory. Simple, portable and fast interactive Android decompilation and analysis tools, without installation, and without Java and Android SDK environment support, currently support apk, dex, multi-dex, odex, oat type of Android file decompilation and analysis.
 
 GDA is implemented using C++,instead of java. And as the use of the bytecode directly to Java pseudo code, no need to convert the Smali assembly after decompiling, so it greatly improve the parsing speed.
 
