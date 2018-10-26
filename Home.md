@@ -1,14 +1,19 @@
 
-GDA3 introduction([the new version download](http://www.gda.wiki:9090/))
+## introduction([the new version download](http://www.gda.wiki:9090/))
 
-GDA is a succinct, portable, fast interactive Android decompiling tool, It provides powerful static analysis function, and currently supports APK, DEX, ODEX, oat type of Android file.
+I am a reverse engineer. Sometimes, when I go to the customer site for Android malware analysis, the client asks me not to install any programs, and because almost all Android analysis tools need to install a Java environment, the analysis becomes difficult in this case. And a lot of times, I need to analyze in a pure virtual machine and get tired of installing various support environments. So I decided to develop the tool, and it took me nearly three years to develop it from start to finish. During the day, I need to work, and most of my spare time is occupied to complete the development of the tool.
 
-GDA get rid of the use of the slow speed of Java, using the C++ to complete analysis of the core function . And as the use of the bytecode directly to Java pseudo code, no need to convert the Smali assembly after decompiling, so it greatly improve the parsing speed.
+Note: Some versions of the tool are protected by TMD, so it will be reported by anti-virus software. Please add a white list when using it.
+## GDA
+
+GDA is the more succinct, portable and fast interactive Android decompiler, It provides powerful static analysis supporting, and currently supports APK, DEX, ODEX, oat file.
+
+GDA is implemented using C++,instead of java. And as the use of the bytecode directly to Java pseudo code, no need to convert the Smali assembly after decompiling, so it greatly improve the parsing speed.
 
 This tool provides many useful sub-tools, such as check shell(protection software), ODEX to DEX, Oat to DEX, XML binary parser, algorithm tool, Android device memory dump and so on. 	In the interactive analysis, provides a string, method, and domain cross references query,  function query, the caller query, comments, and analysis results saving, and so on.
 I rewritten all Decompiler code basing on Decompiling theory for GDA3, And the disassembly engine, data flow analysis, interlingua optimization, structured analysis and so on,they have all made significant changes.And I also optimized the DEX parsing engine, malicious behavior detection engine, checking shell engine, compared with GDA1 and GDA2, The speed, stability and experience of the analysis are all great improvement and upgrading.
 
-一、Main Interface
+## 一、Main Interface
 Opening the GDA and draging the APK file that you want to analyze to the software interface:
 
 ![](https://pic3.zhimg.com/v2-120999005cc1da1ab2e6638f0f45454e_b.png)
@@ -29,22 +34,22 @@ Double click into the called function, and X cross reference looks at the caller
 
 ![](https://pic3.zhimg.com/v2-723ad1594dfb74c4e4fffa7017a63b86_b.png)
 
-二、Shortcut key
+## 二、Shortcut key
 
 Shortcut key function description
 
 ![](https://pic3.zhimg.com/v2-f409332832e2f110e15c0fa1983d72fa_b.jpg)
 
 
-三、Auxiliary tool
+## 三、Auxiliary tool
 
-1.Binary XML decoding
+# 1.Binary XML decoding
 
 Fully autonomous decoding IS able to circumvent the decoding technique and successfully parse XML.
 
 ![](https://pic1.zhimg.com/v2-fb5e7add374dc5d5ed9c76dd054210a8_b.png)
 
-2.Algorithmic Tool
+# 2.Algorithmic Tool
 
 The tool implements encryption and decryption functions。the implemented algorithms is following:
 
@@ -63,22 +68,22 @@ Coding：base62, base64
 
 
 
-3.Dump tools
+# 3.Dump tools
 Specific use of reference to know:
 https://zhuanlan.zhihu.com/p/26341224
 
 ![](https://pic3.zhimg.com/v2-fcfbd8d60b15dfc7947d57591d16401e_b.png)
 
-4.Search tools(S）
+# 4.Search tools(S）
 
 ![](https://pic2.zhimg.com/v2-763a416f5b63b291b94e6cb397ee0815_b.png)
 
 
-四、Examples OF Android Malware Static analysis
+## 四、Examples OF Android Malware Static analysis
 
 This section introduces the basic usage of GDA through a Malware sample file.
 
-A．Profiling
+# A．Profiling
 
 The purpose of the brief analysis is to make a simple understanding and mastery of APK as a whole，Here's a Android malware as an example to introduce the use of GDA.
 
@@ -120,7 +125,7 @@ The method@ region of AllAPI supports cross referencing functions
 
 ![](https://pic4.zhimg.com/v2-ce0713f9d663512ebdae145b769263df_b.png)
 
-B、Detailed analysis
+# B、Detailed analysis
 
 Detailed analysis is a comprehensive analysis for the malicious software execution logic and implementation process, the following brief introduction to the basic usage of GDA.
 click OPTLoad to enter the execution entry function of APK, and the onCreate function of MainActivity is the first execution function of the APK.
