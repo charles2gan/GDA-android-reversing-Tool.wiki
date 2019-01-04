@@ -3,15 +3,15 @@
 
 I am a reverse engineer. Sometimes, when I go to the customer site for Android malware analysis, the client asks me not to install any programs, and because almost all Android analysis tools need to install a Java environment, the analysis becomes difficult in this case. And a lot of times, I need to analyze in a pure virtual machine and get tired of installing various support environments. So I decided to develop the tool, and it took me nearly three years to develop it from start to finish. During the day, I need to work, and most of my spare time is occupied to complete the development of the tool.
 
-Note: Some versions of the tool are protected by TMD, so it will be reported by anti-virus software. Please add a white list when using it.
+Note: Some versions of the tool are protected by TMD, so it will be warned by anti-virus software. Please add a white list when using it.
 
 ## GDA
 
-GDA is a fully interactive decompiler formed by my long-term research and Practice on decompilation theory. Simple, portable and fast interactive Android decompilation and analysis tools, without installation, and without Java and Android SDK environment support, currently support apk, dex, multi-dex, odex, oat type of Android file decompilation and analysis.
+GDA is a fully interactive decompiler formed by my long-term research and Practice on decompilation theory. Simple, portable and fast interactive Android decompilation and analysis tools, without installation, and without Java and Android SDK environment support, currently support the decompilation and analysis of apk, dex, multi-dex, odex, oat type of Android file .
 
-GDA is implemented using C++,instead of java. And as the use of the bytecode directly to Java pseudo code, no need to convert the Smali assembly after decompiling, so it greatly improve the parsing speed.
+GDA is implemented using C++,instead of java. And as the use of the bytecode directly to Java pseudo code, no need to convert the Smali assembly after decompiling, so it greatly improve the analysis speed.
 
-This tool provides many useful sub-tools, such as check shell(protection software), ODEX to DEX, Oat to DEX, XML binary parser, algorithm tool, Android device memory dump and so on. 	In the interactive analysis, provides a string, method, and domain cross references query,  function query, the caller query, comments, and analysis results saving, and so on.
+And, it provides many useful sub-tools, such as check shell(Packer), ODEX to DEX, Oat to DEX, XML binary parser, algorithm tool, Android device memory dump and so on. 	In the interactive analysis, provides a string, method, and domain cross references query,  function query, the caller query, comments, and analysis results saving, and so on.
 I rewritten all Decompiler code basing on Decompiling theory for GDA3, And the disassembly engine, data flow analysis, interlingua optimization, structured analysis and so on,they have all made significant changes.And I also optimized the DEX parsing engine, malicious behavior detection engine, checking shell engine, compared with GDA1 and GDA2, The speed, stability and experience of the analysis are all great improvement and upgrading.
 
 ## 一、Main Interface
