@@ -8,12 +8,23 @@ GDA is a Dalvik bytecode decompiler written entirely in c++. Unlike most app ana
 
 Open GDA and drag the apk file you want to analyze to the software interface: 
 
-![](https://pic1.zhimg.com/80/v2-2d8f5567d5cedf69d56327bd8ad9868c_hd.jpg)
-1. View all strings; 2. View all used strings; 3 view all APIs; 4. View AndroidManifest files;
-Hexadecimal browsing data; 6. Suspicious (malicious behavior analysis); 7. Vulnerability static scanning (to be implemented); 8. Expand permissions and view the module to which the permissions belong (method); 9. Classes and methods, if there are more DexClass*, indicates that apk uses mulitdex.
-10, Dex head, did not click on DexClass to display the corresponding head, each color block represents a different area of ​​the head, the mouse moves on it can see the prompt, each offset can right click to jump to the data area where the offset is located.
-11. Overview of the permissions of the application; 12. Search/access records, double-click to view historical access; 13. Click to enter the entry function (method); 14. Connect the android device for memory dump.
-
+> ![](https://pic1.zhimg.com/80/v2-2d8f5567d5cedf69d56327bd8ad9868c_hd.jpg)
+> ```
+> 1. View all strings; 
+> 2. View all used strings; 
+> 3. view all APIs; 
+> 4. View AndroidManifest files;
+> 5. Hexadecimal browsing data; 
+> 6. Suspicious (malicious behavior analysis); 
+> > 7. Vulnerability static scanning (to be implemented); 
+> 8. Expand permissions and view the module to which the permissions belong (method); 
+> 9. Classes and methods, if there are more DexClass*, indicates that apk uses mulitdex.
+> 10, Dex head, did not click on DexClass to display the corresponding head, each color block represents a different area of ​​the head, the mouse moves on it can see the prompt, each offset can right click to jump to the data area where the offset is located.
+> 11. Overview of the permissions of the application; 
+> 12. Search/access records, double-click to view historical access; 
+> 13. Click to enter the entry function (method); 
+> 14. Connect the android device for memory dump.
+> ```
 If the APP is packed(protected), the GDA will automatically identify the packer and display between the Dex header and the APK permissions, as shown in fig:
 
 ![](https://pic1.zhimg.com/v2-a12bf4dfbd4b8c3ff4f72bf5f5de400c_b.png)
