@@ -1,18 +1,7 @@
 
 ## introduction([the new version download](http://www.gda.wiki:9090/))
 
-I am a reverse engineer. Sometimes, when I go to the customer site for Android malware analysis, the client asks me not to install any programs, and because almost all Android analysis tools need to install a Java environment, the analysis becomes difficult in this case. And a lot of times, I need to analyze in a pure virtual machine and get tired of installing various support environments. So I decided to develop the tool, and it took me nearly three years to develop it from start to finish. During the day, I need to work, and most of my spare time is occupied to complete the development of the tool.
-
-Note: Some versions of the tool are protected by TMD, so it will be warned by anti-virus software. Please add a white list when using it.
-
-## GDA
-
-GDA is a fully interactive decompiler formed by my long-term research and Practice on decompilation theory. Simple, portable and fast interactive Android decompilation and analysis tools, without installation, and without Java and Android SDK environment support, currently support the decompilation and analysis of apk, dex, multi-dex, odex, oat type of Android file .
-
-GDA is implemented using C++,instead of java. And as the use of the bytecode directly to Java pseudo code, no need to convert the Smali assembly after decompiling, so it greatly improve the analysis speed.
-
-And, it provides many useful sub-tools, such as check shell(Packer), ODEX to DEX, Oat to DEX, XML binary parser, algorithm tool, Android device memory dump and so on. 	In the interactive analysis, provides a string, method, and domain cross references query,  function query, the caller query, comments, and analysis results saving, and so on.
-I rewritten all Decompiler code basing on Decompiling theory for GDA3, And the disassembly engine, data flow analysis, interlingua optimization, structured analysis and so on,they have all made significant changes.And I also optimized the DEX parsing engine, malicious behavior detection engine, checking shell engine, compared with GDA1 and GDA2, The speed, stability and experience of the analysis are all great improvement and upgrading.
+GDA is a Dalvik bytecode decompiler written entirely in c++. Unlike most app analysis tools, GDA does not need to rely on the Java platform, And as the use of The bytecode directly translated into Java code without Smali code translation. so it is more succinct, more portable and faster.In addition,it supports APK, DEX, ODEX and OAT files.
 
 ## 一、Main Interface
 Opening the GDA and draging the APK file that you want to analyze to the software interface:
