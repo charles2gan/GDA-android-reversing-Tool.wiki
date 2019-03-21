@@ -1,167 +1,179 @@
+## Introduction(the new version download)
+**GDA is a Dalvik bytecode decompiler written entirely in c++. So, unlike most app analysis tools, GDA does not need to rely on the Java platform, And as the use of the Bytecode directly translated into Java code without Smali code translation. So it is more succinct, more portable and faster. In addition, it supports APK, DEX, ODEX and OAT files.**
 
-## introduction([the new version download](http://www.gda.wiki:9090/))
+## 一、MAIN WINDOWS
+Open GDA and drag the APK file you want to analyze to the software UI: 
 
-GDA is a Dalvik bytecode decompiler written entirely in c++. Unlike most app analysis tools, GDA does not need to rely on the Java platform, And as the use of The bytecode directly translated into Java code without Smali code translation. so it is more succinct, more portable and faster.In addition,it supports APK, DEX, ODEX and OAT files.
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/1_main_window.png)
 
-## 一、Main Interface
+ 1. View all strings in DEX; 
+ 2. View all the strings used by all the methods; 
+ 3. View all APIs used by methods; 
+ 4. View AndroidManifest files;
+ 5. Show data by Hexadecimal way; 
+ 6. Suspicious (malicious behavior analysis); 
+ 7. Vulnerability static scanning (to be implemented); 
+ 8. Expand permissions and view the module (method) to which the permissions belong; 
+ 9. Classes and methods, if there are more DexClass*, indicates that APK uses multi-dex.
+ 10, DEX head, did not click on “DexClass*” item to display the corresponding head, each color block represents a different area of ​​the head, the mouse moves on it can see the prompt, each offset can right click to jump to the data area where the offset is located.
+ 11. Overview of the permissions of the application; 
+ 12. Search/access records double-click to view historical access; 
+ 13. Click to enter the entry function (method); 
+ 14. Connect the Android device for the memory dump.
+If the APP is packed, GDA will automatically recognize and show the packer between the Dex header and the APK permission. Otherwise, nothing.
+As shown in the figure:
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/2_packed.png)
+
+The DEX Header is just for fun, you can see the tip that shows the field of the header by moving the cursor over. Click the right mouse button and you can enter the subheader or offset table.
+Then, click the Entry button on the right-top to enter the APK entry function (usually onCreate of the main Activity):
+
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/3_entry_x-ref.png)
 
 
-Open GDA and drag the apk file you want to analyze to the software interface: 
+In the java code area, you can press F5 to view the smali assembly code.
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/4_smali.png)
 
-> ![](https://pic1.zhimg.com/80/v2-2d8f5567d5cedf69d56327bd8ad9868c_hd.jpg)
-> ```
-> 1. View all strings; 
-> 2. View all used strings; 
-> 3. view all APIs; 
-> 4. View AndroidManifest files;
-> 5. Hexadecimal browsing data; 
-> 6. Suspicious (malicious behavior analysis); 
-> > 7. Vulnerability static scanning (to be implemented); 
-> 8. Expand permissions and view the module to which the permissions belong (method); 
-> 9. Classes and methods, if there are more DexClass*, indicates that apk uses mulitdex.
-> 10, Dex head, did not click on DexClass to display the corresponding head, each color block represents a different area of ​​the head, the mouse moves on it can see the prompt, each offset can right click to jump to the data area where the offset is located.
-> 11. Overview of the permissions of the application; 
-> 12. Search/access records, double-click to view historical access; 
-> 13. Click to enter the entry function (method); 
-> 14. Connect the android device for memory dump.
-> ```
-If the APP is packed(protected), the GDA will automatically identify the packer and display between the Dex header and the APK permissions, as shown in fig:
+Double-click on a method to enter the method, view its code, and press X to do cross-reference and view the caller.
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/5_x-ref.png)
 
-![](https://pic1.zhimg.com/v2-a12bf4dfbd4b8c3ff4f72bf5f5de400c_b.png)
+And, you can also extend the tree on the left of the GUI, then choose an item and click right button of the mouse, you will get a pop menu like the following fig:
 
-Click OPTLoad to enter the APK's entry function:
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/6_package_filter.png)
 
-![](https://pic1.zhimg.com/v2-4cfaacf4cc8f29f56177c32a1a144ff0_b.png)
-
-In assembly code area, you can decompile the current method by F5.
-
-![](https://pic2.zhimg.com/v2-fe1c19ab55776a197cd497a97ccbdb19_b.png)
-
-Double click into the called function, and X cross reference looks at the caller.
-
-![](https://pic3.zhimg.com/v2-723ad1594dfb74c4e4fffa7017a63b86_b.png)
 
 ## 二、Shortcut key
+The shortcut key description
 
-Shortcut key function description
+`GDA shortcut key`
 
-![](https://pic3.zhimg.com/v2-f409332832e2f110e15c0fa1983d72fa_b.jpg)
-
+|shortcut    |description|
+|:-|:-|
+|X    |Cross-referencing, locating callers (of strings, classes, methods, field, Smali, Java)|
+|Esc/<-/Backspace    |Back to the last visit|
+|->    |Go to the next accessed View|
+|G    |Jump to the specified offset address|
+|N    |The cursor's placed at the variable/method/class name, and which can be modified|
+|S    |Global Searching for all the elements|
+|C    |Comments，only supports the Java code|
+|DoubleClick    |The cursor's placed at the method/str/field/class, double-click to access objects|
+|M    |the cursor's placed at the Smali line and pressing M, and edit the instruction|
+|UP    |Press “up” key to access the previous method in the tree control|
+|Down    |Press “down” key to access the next method in the tree control|
+|D    |Dump the binary data of methods, only supports the Smali window|
+|Enter     |The modification of edit boxes will take effect|
+|H    |Show data in Hex|
+|Ctr+H    |pop searching history|
+|Ctr+A    |Select all|
+|Ctr+C    |copy|
+|Ctr+V    |Paste, only for editable boxes|
+|Ctr+X    |cut|
+|Ctr+F    |locating the string of the current window|
+|Ctr+S    |Save the current modification into the GDA database file|
 
 ## 三、Auxiliary tool
+### 1. XML decoder
+Fully self-implemented decoding function can bypass the Anti-decoding technology, successfully parse XML
 
-# 1.Binary XML decoding
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/7_xml.png)
 
-Fully autonomous decoding IS able to circumvent the decoding technique and successfully parse XML.
+### 2. Algorithmic Tool
+the tool supports the following algorithm: 
 
-![](https://pic1.zhimg.com/v2-fb5e7add374dc5d5ed9c76dd054210a8_b.png)
+Hash algorithm:             md2 md4 md5 sha sha1 sha224 sha256 sha384 sha512 
+symmetric encryption:     des idea rc2 rc4 rc4-40 rc2-40 rc2-64 bf cast5 aes (128 192 256), with mode such as ecb cbc ofb cfb, other modes such as (cfb1 cfb8) 
+asymmetric encryption:     RSA
+encoding algorithm:         base62, base64 3. 
 
-# 2.Algorithmic Tool
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/8_alg.png)
 
-The tool implements encryption and decryption functions。the implemented algorithms is following:
+The tool accepts 3-types data as input for the key textbox, clear textbox and ciphertext box. Simply, you can directly input string as source data, and also input binary data indicated by “hex:” like the following fig. And you can double click the text box so that the file dialog will be popped, and choose a file as input.
 
-Hash: md2 md4 md5 sha sha1 sha224 sha256 sha384 sha512
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/9_alg2.png)
 
-Symmetric：des idea rc2 rc4 rc4-40 rc2-40 rc2-64 bf cast5 aes(128 192 256)and which module such as:ecb cbc ofb cfb，
-others:cfb1 cfb8
-
-Asymmetric：RSA
-
-Coding：base62, base64
-
-![](https://pic1.zhimg.com/v2-68f62e88330fab1b5acfedef6fea9198_b.png)
-
-![](https://pic1.zhimg.com/v2-2dd4d1ea9453972b03f0ac97d50def80_b.png)
-
-
-
-# 3.Dump tools
-Specific use of reference to know:
+### 3. Dumper
+For instructions, please visit the following links:
 https://zhuanlan.zhihu.com/p/26341224
 
-![](https://pic3.zhimg.com/v2-fcfbd8d60b15dfc7947d57591d16401e_b.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/10_dumper.png)
 
-# 4.Search tools(S）
+### 4.Searching Tool(S)
 
-![](https://pic2.zhimg.com/v2-763a416f5b63b291b94e6cb397ee0815_b.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/11_seaching_tool.png)
 
+## 四、Example of Android Malware Static Analysis 
+This section introduces the basic usage of GDA through a malware sample file.
+A．Summary Analysis
+Summary Analysis is to make a simple understanding of APK as a whole. Here is an example of an Android Malware to illustrate the use of GDA.
 
-## 四、Examples OF Android Malware Static analysis
+1. First, you should drag the malware sample into the GDA. And very quickly you can see its basic information.
 
-This section introduces the basic usage of GDA through a Malware sample file.
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/12_sample-gui.png)
 
-# A．Profiling
+You are able to judge whether the APK is packed according to the presented information. If the APK is not packed, nothing would be presented between DexHeader and Permission.
 
-The purpose of the brief analysis is to make a simple understanding and mastery of APK as a whole，Here's a Android malware as an example to introduce the use of GDA.
+2. Then you can check to see if the virus applies for sensitive permissions. As you see at the bottom of the main window, the APK has enabled a lot of sensitive permissions e.g. READ_SMS, SEND_SMS, READ_CALL_LOG, READ_PHONE_STATE and so on.
 
-1. First, you can drag the sample directly into GDA, and very quickly we can see the analysis results of the main interface. We judge whether there is reinforcement according to the brief results. if there is reinforcement, the main interface will show tip.if there is no indication, no reinforcement.
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/13_sample_per.png)
 
-![](https://pic1.zhimg.com/v2-25c00de231e0766d8aaa8b251763bd0c_b.png)
+3. By clicking the button in toolbar marked in red, you will check the signature information of the APK.
 
-2. Then you can check that the virus opens the scan sensitive permissions, from the main interface, we can see ta lot of sensitive permissions are enable .
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/14_cert.png)
 
-![](https://pic2.zhimg.com/v2-0effb2c532e5ebdf3b54e473bffe9f7d_b.png)
+4. In addition, the AndroidManifest in the top of the tree control can guide you to analyze the config info of Activity, Service, Receive and others in AndroidManifest.xml.
 
-3. We see the signature information of the APK through clicking the toolbar that follows the red markup.
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/15_xml.png)
 
-![](https://pic2.zhimg.com/v2-bafce3694bb8635d48f01097d94342ed_b.png)
+5. Next, you can click the “MalScan” in the tree box to scan the malicious behavior of the APK. So, the following fig shows that malware has many malicious operations.
 
-4.Next, you can analyze the Activity, Service, receive and so on through the “AndroidManifest” in the tree frame.
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/16_malscan.png)
 
-![](https://pic3.zhimg.com/v2-8c44badcb9db11c4b81100ffc56152b2_b.png)
+If you want to go further and analyze the methods associated with this behavior, you can double-click method@xxxxxx to view the code of the method, such as clicking to enter `“[method@0001e5]:  com.itcast.cn112.m.a” `below of `"#Read contacts, SMS and other information:”`  The code of the method will be shown in the following figure.
 
-5.Next, you can also understand the malware's roughly malicious behavior through the MalScan in the tree frame.
+ ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/17_malscan_enter.png)
 
-![](https://pic2.zhimg.com/v2-7c9f2eaa8269056ec4c182e0057ceed1_b.png)
+Of course, it is more difficult to analyze the Smali code. So you can press F5 to decompile it.
 
-It can be seen that the malware has a lot of malicious manipulation. The list following Behavior description is the method of generating malicious behavior of this type. Double click method@ to access this method,For example, click enter the second description ” #读取联系人、短信等信息:” And [method@000067]: com.phone.stop.b.b.run
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/18_f5.png)
 
-![](https://pic2.zhimg.com/v2-7c9f2eaa8269056ec4c182e0057ceed1_b.png)
+As you can see from the figure, the short message box is accessed in this method. 
+In addition, you can also analyze the string and APIs used by the DEX. `AllStrings` will get all the strings in the DEX, and `AppStrings` will only get referenced strings by methods' code. In fact, AppStrings is a more useful string. The `string@`area also supports the operations of cross-reference (X), editing (right-click menu), and double-clicking. 
 
-It's hard to see Smali. Check the decompile code by F5. Figure:
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/19_refstring.png)
 
-![](https://pic3.zhimg.com/v2-e1afd43eff9af81054550fcc0ff0554a_b.png)
+The `method@` area in the operation of `AllAPI` supports cross-reference function. 
 
-It can be seen that this method has realized the reading of the message box, and the analysis of the method is introduced later.
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/20_api.png)
 
-6.In addition, the analysis can also be done by looking at the string and API used by the APK. Where “AllStrings” gets all the strings of the APK, and “AllStrings” only gets all the strings that the Dex uses, and relatively AppStrings is a more useful string. The string@ region also supports cross referencing (X), editing (right-click menu), and double clicking.
+B、JAVA pseudo-code analysis
 
-![](https://pic3.zhimg.com/v2-a1297dbfaee6436af487a756fb37af32_b.png)
+Here, we mainly analyze the DEX so that understand the more detail behavior and execution flow. The following is a brief introduction to the basic use of GDA.
+1. Begin with an analysis of the entry point, click the entry button to enter the entry function of the DEX. Usually, the `OnCreate` function of `MainActivity` is the first execution function of the APK.
 
-The method@ region of AllAPI supports cross referencing functions
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/21_entrypoint.png)
 
-![](https://pic4.zhimg.com/v2-ce0713f9d663512ebdae145b769263df_b.png)
+In order to efficiently analyze the entire DEX, we need to log the identified methods or classes. so, GDA support to rename the method, class, field name and make comments.
+Double-click `a.d（）;` enter the method.
 
-# B、Detailed analysis
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/22_dbclick.png)
 
-Detailed analysis is a comprehensive analysis for the malicious software execution logic and implementation process, the following brief introduction to the basic usage of GDA.
-click OPTLoad to enter the execution entry function of APK, and the onCreate function of MainActivity is the first execution function of the APK.
+the figure shows that the method is just a log method, so we rename the method name, GDA will upgrade all the referenced place.
 
-![](https://pic2.zhimg.com/v2-fff72012a004f8cdd5dea8eb6be2bd85_b.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/23_n.png)
 
-In order to efficiently analyze the entire APK, we need to identify the methods or classes that are identified, and GDA supports the modification of the method name and comments.
-double-clicking h.a();entering this method.
+And rename all the identifiable methods in the same way.
 
-![](https://pic1.zhimg.com/v2-51bb6bf47a653cc3a8512982db0056f0_b.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/24_modified name.png)
 
-You can see that the method is just a initialization of the strings, so we modify the function name “initStr”.
+Sometimes a further description is needed, so the comments(C) can be used.
 
-![](https://pic2.zhimg.com/v2-7706ed37158185f25b288f199b587ddd_b.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/25_comments.png)
 
-By the same way, we can modify all the identified methods .
+Many times, you need to analyze the callers of the current method. You can view them by cross-reference.
 
-![](https://pic1.zhimg.com/v2-5082c246632ce973aa3cbccf559285ec_b.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/26_method_xref.png)
 
-Sometimes you need to make a further description, so you can use the comment function (C).
+Sometimes you want to know where a string is being used. You can place the mouse between the double quotes of the string and press X to see the reference methods.
 
-![](https://pic4.zhimg.com/v2-b8d0a5ae23cfb28afc26e6c2433e1a7b_b.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/27_string_xref.png)
 
-Many times you need to look at the caller of the current method, and you can see it by cross referencing.
-
-![](https://pic3.zhimg.com/v2-6c13e1257b7173d04de7d89064dcd48e_b.png)
-
-Sometimes you also need to know where the current string is being used. You can put the mouse between string double quotes, and press X to see the reference method.
-
-![](https://pic4.zhimg.com/v2-059d732539cf72d3221914a6ff410e27_b.png)
-
-Logic and flow analysis need to identify each method, as far as possible covering all the important methods for functional identification.
+now, the basic usage has been finished, if you have some problems, please comments. And welcome reporting the error.
