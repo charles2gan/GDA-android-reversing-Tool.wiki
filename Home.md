@@ -23,6 +23,7 @@ Open GDA and drag the APK file you want to analyze to the software UI:
 ```
 If the APP is packed, GDA will automatically recognize and show the packer between the Dex header and the APK permission. Otherwise, nothing.
 As shown in the figure:
+
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/2_packed.png)
 
 The DEX Header is just for fun, you can see the tip that shows the field of the header by moving the cursor over. Click the right mouse button and you can enter the subheader or offset table.
@@ -32,9 +33,11 @@ Then, click the Entry button on the right-top to enter the APK entry function (u
 
 
 In the java code area, you can press F5 to view the smali assembly code.
+
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/4_smali.png)
 
 Double-click on a method to enter the method, view its code, and press `X` to do cross-reference and view the caller.
+
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/5_x-ref.png)
 
 And, you can also extend the tree on the left of the GUI, then choose an item and click right button of the mouse, you will get a pop menu like the following fig:
