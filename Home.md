@@ -5,7 +5,7 @@
 Open GDA and drag the APK file you want to analyze to the software UI: 
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/1_main_window.png)
-
+```
  1. View all strings in DEX; 
  2. View all the strings used by all the methods; 
  3. View all APIs used by methods; 
@@ -20,6 +20,7 @@ Open GDA and drag the APK file you want to analyze to the software UI:
  12. Search/access records double-click to view historical access; 
  13. Click to enter the entry function (method); 
  14. Connect the Android device for the memory dump.
+```
 If the APP is packed, GDA will automatically recognize and show the packer between the Dex header and the APK permission. Otherwise, nothing.
 As shown in the figure:
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/2_packed.png)
@@ -33,7 +34,7 @@ Then, click the Entry button on the right-top to enter the APK entry function (u
 In the java code area, you can press F5 to view the smali assembly code.
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/4_smali.png)
 
-Double-click on a method to enter the method, view its code, and press X to do cross-reference and view the caller.
+Double-click on a method to enter the method, view its code, and press `X` to do cross-reference and view the caller.
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/5_x-ref.png)
 
 And, you can also extend the tree on the left of the GUI, then choose an item and click right button of the mouse, you will get a pop menu like the following fig:
@@ -86,7 +87,7 @@ encoding algorithm:         base62, base64 3.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/8_alg.png)
 
-The tool accepts 3-types data as input for the key textbox, clear textbox and ciphertext box. Simply, you can directly input string as source data, and also input binary data indicated by “hex:” like the following fig. And you can double click the text box so that the file dialog will be popped, and choose a file as input.
+The tool accepts 3-types data as input for the key textbox, clear textbox and ciphertext box. Simply, you can directly input string as source data, and also input binary data indicated by `“hex:”` like the following fig. And you can double click the text box so that the file dialog will be popped, and choose a file as input.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/9_alg2.png)
 
@@ -111,7 +112,7 @@ Summary Analysis is to make a simple understanding of APK as a whole. Here is an
 
 You are able to judge whether the APK is packed according to the presented information. If the APK is not packed, nothing would be presented between DexHeader and Permission.
 
-2. Then you can check to see if the virus applies for sensitive permissions. As you see at the bottom of the main window, the APK has enabled a lot of sensitive permissions e.g. READ_SMS, SEND_SMS, READ_CALL_LOG, READ_PHONE_STATE and so on.
+2. Then you can check to see if the virus applies for sensitive permissions. As you see at the bottom of the main window, the APK has enabled a lot of sensitive permissions `e.g. READ_SMS, SEND_SMS, READ_CALL_LOG, READ_PHONE_STATE` and so on.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/13_sample_per.png)
 
@@ -119,11 +120,11 @@ You are able to judge whether the APK is packed according to the presented infor
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/14_cert.png)
 
-4. In addition, the AndroidManifest in the top of the tree control can guide you to analyze the config info of Activity, Service, Receive and others in AndroidManifest.xml.
+4. In addition, the `AndroidManifest` in the top of the tree control can guide you to analyze the config info of `Activity, Service, Receive` and others in AndroidManifest.xml.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/15_xml.png)
 
-5. Next, you can click the “MalScan” in the tree box to scan the malicious behavior of the APK. So, the following fig shows that malware has many malicious operations.
+5. Next, you can click the `“MalScan”` in the tree box to scan the malicious behavior of the APK. So, the following fig shows that malware has many malicious operations.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/16_malscan.png)
 
@@ -131,7 +132,7 @@ If you want to go further and analyze the methods associated with this behavior,
 
  ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/17_malscan_enter.png)
 
-Of course, it is more difficult to analyze the Smali code. So you can press F5 to decompile it.
+Of course, it is more difficult to analyze the Smali code. So you can press `F5` to decompile it.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/18_f5.png)
 
