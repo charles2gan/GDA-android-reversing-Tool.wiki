@@ -15,7 +15,7 @@ Open GDA and drag the APK file you want to analyze to the software UI:
  7. Vulnerability static scanning (to be implemented); 
  8. Expand permissions and view the module (method) to which the permissions belong; 
  9. Classes and methods, if there are more DexClass*, indicates that APK uses multi-dex.
- 10, DEX head, did not click on “DexClass*” item to display the corresponding head, each color block represents a different area of ​​the head, the mouse moves on it can see the prompt, each offset can right click to jump to the data area where the offset is located.
+ 10, DEX head, did not click on “DexClass*” item to display the corresponding head, each color block represents a different area of ​the head, the mouse moves on it can see the prompt, each offset can right click to jump to the data area where the offset is located.
  11. Overview of the permissions of the application; 
  12. Search/access records double-click to view historical access; 
  13. Click to enter the entry function (method); 
@@ -52,6 +52,7 @@ The shortcut key description
 
 |shortcut    |description|
 |:-|:-|
+|F5   |Switch the java to smali, pressing again and back to java|
 |X    |Cross-referencing, locating callers (of strings, classes, methods, field, Smali, Java)|
 |Esc/<-/Backspace    |Back to the last visit|
 |->    |Go to the next accessed View|
