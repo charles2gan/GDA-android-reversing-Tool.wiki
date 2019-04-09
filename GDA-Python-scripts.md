@@ -13,7 +13,8 @@ GDA will search the python2.7-3.7 installing directory. if not find, the message
 All GDA scripts must have the GDA_MAIN function as entry function, and you don't need to import any GDA files in your python scripts. But, you can import GdaImport which is not necessary, just for debugging. By default, the GDA scripting engine has handled the details of the import operation for you.
 
 Example:
-```def GDA_MAIN ( gda_obj):
+```
+def GDA_MAIN ( gda_obj):
     per='the apk permission:\n'
     #  per+=gda_obj.GetAppString()
     #  per+=gda_obj.GetCert()
@@ -169,7 +170,8 @@ Case 6: Deobfuscation script
 The script can recover the obfuscated APK by class file name. In GDA, it only takes a few lines of code to work.
 
 ```
-gda=gda_obj
+def GDA_MAIN ( gda_obj):
+    gda=gda_obj
     Dex0=gda.DexList[0]
     for classi in Dex0.ClassList:
         sourceFileName=gda.GetStringById(classi.sourceFileIdx)
