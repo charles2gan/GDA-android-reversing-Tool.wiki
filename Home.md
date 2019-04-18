@@ -13,8 +13,8 @@ Open GDA and drag the APK file you want to analyze to the software UI:
  5. Show data by Hexadecimal way; 
  6. Suspicious (malicious behavior analysis); 
  7. Vulnerability static scanning (to be implemented); 
- 8. Expand permissions and view the method which the permissions belong to; 
- 9. Classes and methods, if there are more DexClass*, indicates that APK uses multi-dex.
+ 8. Expanding permissions and viewing the method which the permissions belong to; 
+ 9. Classes and methods, if there are more DexClass*, indicating that APK uses multi-dex.
  10, DEX head, click on “DexClass*” item to display the corresponding head, each color block represents a different area of ​the head. the prompt will be shown when the mouse moves over on it. right-clicking in the area that is offset and jump to reference location.
  11. Overview of the permissions applied by the application; 
  12. Double-click to view historical access; 
@@ -56,13 +56,13 @@ The shortcut key description
 |F    |Trace the args and return value by dataflow analysis|
 |X    |Cross-referencing, locating callers (of strings, classes, methods, field, Smali, Java)|
 |Esc/<-/Backspace    |Back to the last visit|
-|->    |Go to the next visit|
+|->    |Forward to the next visit|
 |G    |Jump to somewhere by you inputting offset |
 |N    |Rename the variable/method/class name|
 |S    |Search for all the elements by the given string|
 |C    |Comments. Only supports the Java code|
 |DoubleClick    |The cursor's placed at the method/str/field/class, and double-click to access objects|
-|M    |the cursor's placed at the Smali line and pressing 'M' to edit the instruction|
+|M    |the cursor's placed at the Smali line and pressing the key 'M' to edit the instruction|
 |UP    |Press 'up' key to access the up-method in the tree control|
 |Down    |Press “down” key to access the down-method in the tree control|
 |D    |Dump the binary data of methods, only supports the Smali window|
