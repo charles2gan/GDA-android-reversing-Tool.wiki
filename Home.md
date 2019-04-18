@@ -53,7 +53,7 @@ The shortcut key description
 |shortcut    |description|
 |:-|:-|
 |F5   |Switch java to smali, pressing it again for back to java|
-|F    |tracing the args and return value by dataflow analysis|
+|F    |Trace the args and return value by dataflow analysis|
 |X    |Cross-referencing, locating callers (of strings, classes, methods, field, Smali, Java)|
 |Esc/<-/Backspace    |Back to the last visit|
 |->    |Go to the next visit|
