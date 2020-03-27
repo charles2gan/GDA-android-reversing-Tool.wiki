@@ -118,7 +118,7 @@ https://zhuanlan.zhihu.com/p/26341224
 
 This section introduces the basic usage of GDA through a malware sample file.
 
-A．Summary Analysis
+###A．Summary Analysis
 
 Summary Analysis is to make a simple understanding of the whole APK. Here is an example of an Android Malware to illustrate the usage of GDA.
 
@@ -162,7 +162,7 @@ The `method@` area in the operation of `AllAPI` supports cross-reference functio
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/20_api.png)
 
-B、JAVA pseudo-code analysis
+###B、JAVA pseudo-code analysis
 
 Here, we mainly show some interactive operation in java codes. The following is a brief introduction to the basic use of GDA.
 
