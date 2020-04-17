@@ -1,4 +1,3 @@
-# GDA Static Taint analysis
 
 `gjden  November 5, 2018`
 
