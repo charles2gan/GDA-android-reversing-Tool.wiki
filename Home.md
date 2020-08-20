@@ -108,8 +108,8 @@ The alg-tool accepts 3-types inputs as the key, plaintext, and ciphertext. Simpl
 For more detail, please visit the following links:
 https://zhuanlan.zhihu.com/p/26341224
 
-![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/10_dumper.png)
-
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/10_dumper1.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/10_dumper2.png)
 ### 4.Searching Tool(S)
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/11_seaching_tool.png)
