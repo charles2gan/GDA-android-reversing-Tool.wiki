@@ -13,8 +13,10 @@ Packed:		Not Packed
 Min SDK:	15
 Target SDK:	28
 ```
-Python decrypting script code: method one and method two
-Java decrypting script code: method one and method two
+
+Python decrypting script code: ***[script one](https://link.zhihu.com/?target=https%3A//github.com/charles2gan/GDA-android-reversing-Tool/blob/master/python%2520sample/example8-decodestr.py), [script two](https://link.zhihu.com/?target=https%3A//github.com/charles2gan/GDA-android-reversing-Tool/blob/master/python%2520sample/example8-decodestr2.py)***
+
+Java decrypting script code(in zip): ***[script one and two](https://link.zhihu.com/?target=https%3A//github.com/charles2gan/GDA-android-reversing-Tool/blob/master/JavaPlugin.zip)***
 
 # 一、 Decryption with Python
 
