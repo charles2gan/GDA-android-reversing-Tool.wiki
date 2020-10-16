@@ -1,5 +1,5 @@
 ## Introduction([new version](www.gda.wiki:9090))
-**GDA is a Dalvik bytecode decompiler written entirely in c++. So, unlike most app analysis tools, GDA does not need to rely on the Java platform, And as the use of the Bytecode directly translated into Java code without Smali code translation. So it is more succinct, more portable and faster. In addition, it supports APK, DEX, ODEX and OAT files.**
+**GDA is a Dalvik bytecode decompiler written entirely in c++. So, unlike most app analysis tools, GDA does not need to rely on the Java platform, And as the use of the Bytecode directly translated into Java code without Smali code translation. So it is more succinct, more portable and faster. In addition, it supports APK, DEX, ODEX, OAT, JAR, AAR, and CLASS files.**
 
 ## 一、MAIN WINDOWS
 Open GDA and drag the APK file we want to analyze to the software UI: 
