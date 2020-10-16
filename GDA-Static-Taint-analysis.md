@@ -55,7 +55,7 @@
 　　![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA%20taint%20anlysis/GDA%20FlashFlow%20dataflow-1897.png)
 
 
-    ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA%20taint%20anlysis/GDA%20FlashFlow%20dataflow-1899.png)
+　　![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA%20taint%20anlysis/GDA%20FlashFlow%20dataflow-1899.png)
 
 
 ### Smali code data flow analysis
