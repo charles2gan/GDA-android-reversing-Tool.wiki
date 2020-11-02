@@ -2,7 +2,7 @@
 # Introduction
 Important strings in some APKs, especially Android malware, are encrypted to increases the difficulty of reverse engineering. The number of such strings is often large and it is difficult to decrypt them one by one. This guild introduces an easy method to decrypt the kind of strings and write the decrypted string back to the decompiling code. Here, The case of APKs is from malware (Samples are not provided to prevent the spread of risks). The malware information is as follows:
 
-```
+```Python
 [File Base Info]
 File Name:	C:\Users\**\fish.apk
 Package Name:	fdsvcc.bcxa.bvdwq
@@ -47,7 +47,7 @@ So, let's begin.
 
 It is also very simple to implement the decryption algorithm in Python, as follows:
 
-```
+```Python
 def decodeString(gda,idx):
     rawstr=gda.GetStringById(idx)
     if rawstr==None:
@@ -74,7 +74,7 @@ First, we need to find the decryption method and its caller. In the decompiled `
 
 The index of the method(the index is the index of the method in the DEX file) is 004fc9, and then we can locate the function through the following code.
 
-```
+```Python
 def GDA_MAIN(gda_obj):
     gda=gda_obj             #GDA object
     Dex0=gda.DexList[0]     #The first DEX of apk
@@ -92,7 +92,7 @@ After finding the caller, we also need to find the position of the decryption me
 
 We can see that encrypted strings appear above `Request.ALLATORIxDEMO`. Therefore, we disassemble the caller (through python API `GetSmaliCodeById`) to get smali, and then reverse locate the strings from the line where the decryption method is called, and extract the index of the string for decryption. The python code is as follows (the dictionaries `callorTable={}` and `strIdxTable={}` are added to the original python code To prevent repeated process).
 
-```
+```Python
 clist=method.callorIdxList
 destr=''
 for idx in clist:
