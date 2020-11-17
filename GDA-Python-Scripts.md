@@ -1,6 +1,6 @@
 # GDA Python scripts
 
-## I. briefly
+## I. Briefly
 In order to provide more flexible analysis and DATA exchange, GDA has provided Python scripting support since version 3.6. All the information about classes and methods in the DEX file is provided by lists and dictionaries of Python, in which classes and methods are organized in lists and dictionaries to improve the access speed of classes and methods. Of course, you have to load an APK/DEX/ODEX/oat/GDA DB file before using the script.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_Python_Pic/1_loadscript.png)
