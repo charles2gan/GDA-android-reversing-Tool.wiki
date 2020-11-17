@@ -3,7 +3,7 @@
 
 [Old Guide](http://www.gda.wiki:9090/dataFlow.php)
 
-## 1. Brief introduction of FlashFlow
+## 1. Brief Introduction of FlashFlow
 
 　　For a long time, Researchers have tried to apply dataflow analysis(static and dynamic tait propagation) to the APP security analysis and have made a lot of achievements. but there are still many limitations in practical application, such as complex environment configuration, instability, slow speed, path explosion, large memory consumption, hard disk explosion and so on, which make the practical application very inconvenient, most of them are still used in academic research. So in 2018, I decided to write a lightweight static taint analysis engine -- Flashflow to solve the above acute problems, which took me several weeks.  At the end of the year, I finished the engine test and then added it to the release version of GDA decompiler (starting from gda3.62, it supports variable and register tracking). 
 
