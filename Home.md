@@ -116,6 +116,7 @@ Here, we mainly show some interactive operations in java codes. The following is
 1. Begin with the entry point, click the entry button to view the entry method. 
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/21_entrypoint.png)
+
 If the decompiling method is too large, we need to search the interesting keyword in the current code, we can press ctr+f to launch the searching box.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/22_dbclick.png)
@@ -171,6 +172,7 @@ https://zhuanlan.zhihu.com/p/26341224
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/10_dumper1.png)
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/10_dumper2.png)
+
 ### 4.Searching Tool(S)
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/11_seaching_tool.png)
