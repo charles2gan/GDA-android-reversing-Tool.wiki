@@ -128,7 +128,7 @@ For example, double-click `a.d（）` and the following fig will be shown. Obvio
 
 Then, we rename all the identifiable methods in the same way.
 
-![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/24_modified name.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/GDA_PIC/24_modified%20name.png)
 
 If we want to do a further description, the comments(C) can be used.
 
