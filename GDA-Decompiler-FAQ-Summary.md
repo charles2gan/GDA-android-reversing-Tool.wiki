@@ -57,7 +57,7 @@ GDA provides three searching modes: `global-search`, `page-search`, and `tree-bo
 
 GDA was originally personal (I have started to play with reverse engineering since 2007 and always wanted to write a compiler of my own. Decompiler is the most infrastructure software system in reverse engineering and security, just as it is important for programmers.) , after nearly six years of free, a professional version was issued to be able to maintain the project continuously. In order to keep GDA free to use, the free version does not remove any features. Besides providing full decompiler analysis features, I will continue to optimize and add new features for free. See the differences:
 
-http://www.gda.wiki:9090/buy.php
+http://www.gda.wiki:9090/buy.php?language=en
 
 
 ### 9.Can GDA enable window zoom?
