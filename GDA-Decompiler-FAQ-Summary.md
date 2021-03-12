@@ -12,7 +12,7 @@
 
 
 
-In recent years, peoples from many different country or region such as have asked me many questions, which are a bit too busy to meet. Many of the questions are of the same category, some of which are more repetitive. Therefore, here I will put forward some of the questions related to GDA decompiler and the high-frequency questions in using skills, and give the corresponding answers. There are also background questions, which are not listed below.
+In recent years, peoples from many different country or region such as have asked me many questions, which are a bit too busy to meet. It's true that I don't have a complete usage document, which brings me a lot of trouble. Who can help me? Many of the questions are of the same category, some of which are more repetitive. Therefore, here I will put forward some of the questions related to GDA decompiler and the high-frequency questions in using skills, and give the corresponding answers. There are also background questions, which are not listed below.
 
 
 ### 1. Is GDA a new decompiler, not an integrated analysis environment?
