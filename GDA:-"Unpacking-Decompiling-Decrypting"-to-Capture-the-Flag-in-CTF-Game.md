@@ -9,7 +9,7 @@ Recommended to use the latest version of GDA:  it’s more stable.
 
 # 一、CTF case
 
-The case is from a Flag game in the `2020 WANGDING CUP`. There is an apk file that you should find the flag as soon as possible. Drag it into GDA, we find it packed & encrypted by 360. So the key to winning is how to unpack/decrypt it. 
+The case is from a Flag game in the `2020 WANGDING CUP`. There is an apk file that you should find the flag as soon as possible. Drag it into GDA, we find it packed & protected by 360. So the key to winning is how to unpack/decrypt it. 
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/CTF1/1.png)
 
