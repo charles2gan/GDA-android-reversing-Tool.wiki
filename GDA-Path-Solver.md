@@ -14,13 +14,19 @@
 ## The Idea of GDA Path Solving
 
 　　　A program can be regarded as a set of finite nonlinear data flows, whose branches and flows are determined by the call chain and control flow. A flowing data with direction form a path. On the contrary, each path also determines the direction of data flow just like the pipeline of data. In a complex program, there would be dozens or even millions of paths, and then under the action of numerous branch instructions and call-tree, a complex network is formed. Therefore, the program path solution here mainly solves the connectivity problem of two or more specific nodes. All the connectivity paths are the set of solutions. Of course, the problem of multi-node connectivity can be simplified to the problem of two-node connectivity.
+
 　　　In GDA, it mainly solves the path between two nodes, and the node of the path is a low-level intermediate expression(LIR). Here, I call the starting point of path solving as a source and the target node as a target. This guild mainly uses the method of data flow analysis to spread data with source as the starting point, combined with the control flow diagram, call tree, and object association. In the process of transmission, circulation (loop) and path explosion should be prevented. Finally, the solution results are recorded. In the real world application process, we do not have to spend a lot of energy on all the LIR nodes (any LIR node can be analyzed by using the taint propagation analysis based on smali), we pay more attention to function call nodes.
+
 　　　In GDA decompiler, the path set of two nodes is solved by arbitrary value reachability. Because the two nodes often have too many paths to connect, it is very cumbersome to show on GUI. Therefore, in order to reduce the complexity, I will filter out the non-calling nodes in the solution results, and retain the key function call points, so as to facilitate analysis and locating.
 
 
 ## HOW TO DO
 
-　　　Open GDA decompiler, Menu > Tool > Path Solving, and the path solving dialog will pop up. We can select APIs on the right side of the dialog to search the API in real-time. If you would like to search for NON-APIs(methods of classes), you can cancel the selection by clicking it. In the search results, we can choose an interesting result as the source or target.
+　　　Open GDA decompiler, Menu > Tool > Path Solving, and the path solving dialog will pop up. 
+
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/PathSolving/0.png)
+
+We can select APIs on the right side of the dialog to search the API in real-time. If you would like to search for NON-APIs(methods of classes), you can cancel the selection by clicking it. In the search results, we can choose an interesting result as the source or target.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/PathSolving/1.png)
 
@@ -39,10 +45,12 @@
 By default, GDA only writes the solved source and target to the tree.
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/PathSolving/5.png)
-![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/PathSolving/6.png)
+
 
 If you are interested in the details of the path, you can right-click > detail to view the detail of path execution.
 
-![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/PathSolving/7.png)
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/PathSolving/6.png)
 
 At the same time, when you click on each node, GDA automatically locates the node in the decompiling (or smali) code. Because it is difficult to save the reallocation of the original instructions when decompiling, so difficult to accurately locate the node location in Java code, but it can be accurately located in the smali code(just press F5).
+
+![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/PathSolving/p.gif)
