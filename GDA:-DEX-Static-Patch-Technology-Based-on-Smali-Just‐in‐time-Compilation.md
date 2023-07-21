@@ -121,7 +121,7 @@ To delete all junk instructions through broad-spectrum matching, it is necessary
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/LiteSmali/10.junkrule.jpg)
 
-The two question marks in the rule represent an arbitrary byte match, and the length of any value is specified through curly braces. The rule is very simple and easy to use. Like 1a05?? {2} 6e101b?? {3} The following instructions can be matched:
+The `??` marks in the rule represent an arbitrary byte match, and the length is specified through `{}`. The rule is very simple and easy to use. Like `1a05??{2}6e101b??{3}` The following instructions can be matched:
 
 ![](https://github.com/charles2gan/GDA-android-reversing-Tool/blob/master/guild-pic/LiteSmali/11.junrule.jpg)
 
